@@ -11,7 +11,13 @@ Cada subcomando reenvía sus argumentos al módulo que ya hace el trabajo, así 
 """
 
 import importlib
+import os
 import sys
+
+# Hace que los módulos del proyecto (run.py, scorecard.py, server.py, ...) sean
+# importables aunque 'pilab' se ejecute como comando instalado: su ruta de
+# búsqueda no incluye la carpeta del proyecto, así que la añadimos a mano.
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 
 # subcomando -> (módulo, descripción). El módulo debe exponer main().
 COMMANDS = {

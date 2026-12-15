@@ -1,9 +1,5 @@
 name: CI
 
-# Ejecuta la suite de tests del laboratorio en varias versiones de Python.
-# El proyecto no tiene dependencias obligatorias, así que el CI es rápido y
-# no necesita instalar nada salvo el propio paquete.
-
 on:
   push:
     branches: [ main, master ]
@@ -12,11 +8,14 @@ on:
 
 jobs:
   tests:
-    runs-on: ubuntu-latest
+    runs-on: ${{ matrix.os }}
     strategy:
       fail-fast: false
       matrix:
-        python-version: ["3.8", "3.10", "3.12"]
+        include:
+          - { python-version: "3.8",  os: ubuntu-22.04 }
+          - { python-version: "3.10", os: ubuntu-latest }
+          - { python-version: "3.12", os: ubuntu-latest }
     steps:
       - uses: actions/checkout@v4
 
