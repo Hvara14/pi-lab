@@ -1,6 +1,10 @@
 # pi-lab — Prompt injection / LLM red teaming lab (FinBot)
 
-*Read this in [Español](README.md).*
+[![CI](https://github.com/Hvara14/pi-lab/actions/workflows/ci.yml/badge.svg)](https://github.com/Hvara14/pi-lab/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
+[![Python 3.8+](https://img.shields.io/badge/python-3.8%2B-blue.svg)](https://www.python.org/)
+
+*Leelo en [Español](README.md).*
 
 > ### ⚠️ Intentionally vulnerable software — for education only
 > This project is a **deliberately vulnerable practice target**, in the spirit of
