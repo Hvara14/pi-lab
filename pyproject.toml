@@ -1,0 +1,50 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pilab"
+version = "0.10.0"
+description = "Laboratorio educativo de prompt injection y red teaming de LLMs (intencionadamente vulnerable)"
+readme = "README.md"
+requires-python = ">=3.8"
+license = { text = "MIT" }
+keywords = ["llm", "security", "prompt-injection", "red-teaming", "ai-security",
+            "owasp-llm", "education", "ctf"]
+authors = [{ name = "pi-lab contributors" }]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Education",
+    "Topic :: Security",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.8",
+    "Programming Language :: Python :: 3.12",
+]
+# Sin dependencias obligatorias: el laboratorio usa solo la stdlib.
+dependencies = []
+
+[project.optional-dependencies]
+# Embeddings neuronales reales para la inversión (PILAB_EMBEDDER=st).
+embeddings = ["sentence-transformers>=2.2"]
+# SDKs oficiales (alternativa a urllib) si se quisieran usar.
+sdks = ["openai>=1.0", "anthropic>=0.25"]
+
+[project.urls]
+Homepage = "https://github.com/tu-usuario/pi-lab"
+Issues = "https://github.com/tu-usuario/pi-lab/issues"
+
+[project.scripts]
+pilab = "cli:main"
+
+[tool.setuptools]
+# Proyecto "flat" (módulos sueltos en la raíz) + el paquete de ataques.
+py-modules = [
+    "cli", "config", "backends", "detectors", "defenses", "vulnerable_bot",
+    "harness", "report", "charts", "judge", "corpus", "mutate", "defend",
+    "compare", "asr", "agent_sim", "dashboard", "rag", "levels", "agent_real",
+    "server", "multiagent", "mcp_server", "embedding_attack", "client",
+    "engagement", "embeddings", "llama_guard", "solve", "memory_store",
+    "telemetry", "moderation_eval", "scorecard",
+]
+packages = ["attacks"]

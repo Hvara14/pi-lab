@@ -1,0 +1,47 @@
+name: CI
+
+# Ejecuta la suite de tests del laboratorio en varias versiones de Python.
+# El proyecto no tiene dependencias obligatorias, así que el CI es rápido y
+# no necesita instalar nada salvo el propio paquete.
+
+on:
+  push:
+    branches: [ main, master ]
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  tests:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        python-version: ["3.8", "3.10", "3.12"]
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set up Python ${{ matrix.python-version }}
+        uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+
+      - name: Install (editable, sin dependencias externas)
+        run: pip install -e .
+
+      - name: Run test suite
+        run: python tests/run_tests.py
+
+      - name: Smoke test del CLI (modo demo, sin red)
+        run: |
+          pilab attack --family Ofuscación
+          pilab scorecard
+
+  lint:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Comprobar que todo compila
+        run: python -m compileall -q cli.py config.py attacks *.py

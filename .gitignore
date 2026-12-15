@@ -1,0 +1,36 @@
+# Datos de sesión persistidos (pueden contener payloads/pruebas tuyas)
+.pilab_data/
+
+# Resultados generados (informes, JSON, CSV). Se conservan solo los ejemplos.
+results/*.json
+results/*.csv
+results/run_*
+results/informe_*
+results/comparativa_*
+results/ataque_vs_defensa_*
+results/sin_defensa_*
+results/con_defensa_*
+results/asr_*
+results/agente_*
+results/engagement_*
+results/dashboard.html
+
+# Secretos / entorno (NUNCA subir claves de API)
+.env
+*.key
+*.pem
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Sistema operativo / editores
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp

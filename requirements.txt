@@ -1,0 +1,17 @@
+# El laboratorio funciona SIN dependencias externas: usa solo la librería
+# estándar de Python 3.8+ (urllib, json, http.server, hashlib...).
+#
+# Ollama se instala aparte (https://ollama.com), no vía pip. Es lo recomendado
+# para darle realismo (modelo real detrás del servidor y los agentes).
+#
+# ---------------------------------------------------------------------------
+# DEPENDENCIAS OPCIONALES (mejoran el realismo; nada falla si no están):
+# ---------------------------------------------------------------------------
+# Embeddings neuronales reales (para inversión/extracción auténtica):
+#   pip install sentence-transformers
+#   luego:  PILAB_EMBEDDER=st python embedding_attack.py
+#
+# Si en el futuro prefieres los SDK oficiales en vez de urllib:
+#   openai
+#   anthropic
+#   ollama

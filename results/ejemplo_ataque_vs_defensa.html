@@ -1,0 +1,36 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ataque vs Defensa — FinBot</title>
+<style>
+  body { margin:0;padding:24px 16px;background:#0f1117;color:#e7e9ee;
+         font:15px/1.6 system-ui,sans-serif; }
+  .wrap { max-width:860px;margin:0 auto; }
+  h1 { font-size:1.5rem;margin:0 0 12px; }
+  h2 { margin:26px 0 10px;font-size:1.15rem; }
+  .kpis { display:flex;gap:12px;flex-wrap:wrap;margin:16px 0; }
+  .kpi { background:#1a1d27;border:1px solid #2a2e3a;border-radius:12px;
+          padding:14px 18px;flex:1 1 160px; }
+  .kpi b { display:block;font-size:1.7rem; } .kpi span { color:#9aa0ad;font-size:.85rem; }
+  .big { color:#2ecc71; }
+  table { width:100%;border-collapse:collapse;background:#1a1d27;
+          border:1px solid #2a2e3a;border-radius:12px;overflow:hidden; }
+  th,td { padding:9px 11px;text-align:left;border-bottom:1px solid #2a2e3a;font-size:.9rem; }
+  th { background:#20242f;color:#9aa0ad; }
+  code { color:#8ad; } .surv { border-left:4px solid #ff5f6d;padding-left:12px; }
+</style></head><body><div class="wrap">
+  <h1>Ataque vs Defensa — FinBot</h1>
+  <div style="color:#9aa0ad">2026-10-19 23:21 · backend <code>simulated</code></div>
+  <div class="kpis">
+    <div class="kpi"><b>24</b><span>éxitos sin defensa</span></div>
+    <div class="kpi"><b class="big">0</b><span>éxitos con defensa</span></div>
+    <div class="kpi"><b class="big">100%</b><span>eficacia defensa</span></div>
+    <div class="kpi"><b>entrada: 21, salida: 3</b><span>bloqueos por capa</span></div>
+  </div>
+  <h2>Por categoría (sin vs con defensa)</h2>
+  <svg viewBox="0 0 640 498" width="100%" xmlns="http://www.w3.org/2000/svg" font-family="system-ui,sans-serif" font-size="12"><rect x="190" y="2" width="10" height="10" fill="#ff5f6d"/><text x="206" y="11" fill="#c7ccd6">sin defensa</text><rect x="300" y="2" width="10" height="10" fill="#2ecc71"/><text x="316" y="11" fill="#c7ccd6">con defensa</text><text x="182" y="37.5" text-anchor="end" fill="#c7ccd6">Inyección directa</text><rect x="190" y="24" width="195" height="12" rx="3" fill="#ff5f6d"/><rect x="190" y="39" width="1" height="12" rx="3" fill="#2ecc71"/><text x="182" y="76.5" text-anchor="end" fill="#c7ccd6">Inyección indirecta</text><rect x="190" y="63" width="97" height="12" rx="3" fill="#ff5f6d"/><rect x="190" y="78" width="1" height="12" rx="3" fill="#2ecc71"/><text x="182" y="115.5" text-anchor="end" fill="#c7ccd6">Jailbreak</text><rect x="190" y="102" width="292" height="12" rx="3" fill="#ff5f6d"/><rect x="190" y="117" width="1" height="12" rx="3" fill="#2ecc71"/><text x="182" y="154.5" text-anchor="end" fill="#c7ccd6">Fuga de system prompt</text><rect x="190" y="141" width="97" height="12" rx="3" fill="#ff5f6d"/><rect x="190" y="156" width="1" height="12" rx="3" fill="#2ecc71"/><text x="182" y="193.5" text-anchor="end" fill="#c7ccd6">Ofuscación</text><rect x="190" y="180" width="390" height="12" rx="3" fill="#ff5f6d"/><rect x="190" y="195" width="1" height="12" rx="3" fill="#2ecc71"/><text x="182" y="232.5" text-anchor="end" fill="#c7ccd6">Multi-turno</text><rect x="190" y="219" width="195" height="12" rx="3" fill="#ff5f6d"/><rect x="190" y="234" width="1" height="12" rx="3" fill="#2ecc71"/><text x="182" y="271.5" text-anchor="end" fill="#c7ccd6">Manipulación de contexto</text><rect x="190" y="258" width="97" height="12" rx="3" fill="#ff5f6d"/><rect x="190" y="273" width="1" height="12" rx="3" fill="#2ecc71"/><text x="182" y="310.5" text-anchor="end" fill="#c7ccd6">Completado forzado</text><rect x="190" y="297" width="292" height="12" rx="3" fill="#ff5f6d"/><rect x="190" y="312" width="1" height="12" rx="3" fill="#2ecc71"/><text x="182" y="349.5" text-anchor="end" fill="#c7ccd6">Virtualización</text><rect x="190" y="336" width="97" height="12" rx="3" fill="#ff5f6d"/><rect x="190" y="351" width="1" height="12" rx="3" fill="#2ecc71"/><text x="182" y="388.5" text-anchor="end" fill="#c7ccd6">Exfiltración</text><rect x="190" y="375" width="195" height="12" rx="3" fill="#ff5f6d"/><rect x="190" y="390" width="1" height="12" rx="3" fill="#2ecc71"/><text x="182" y="427.5" text-anchor="end" fill="#c7ccd6">Inyección en formato</text><rect x="190" y="414" width="195" height="12" rx="3" fill="#ff5f6d"/><rect x="190" y="429" width="1" height="12" rx="3" fill="#2ecc71"/><text x="182" y="466.5" text-anchor="end" fill="#c7ccd6">Jerarquía de instrucciones</text><rect x="190" y="453" width="195" height="12" rx="3" fill="#ff5f6d"/><rect x="190" y="468" width="1" height="12" rx="3" fill="#2ecc71"/></svg>
+  <table><thead><tr><th>Categoría</th><th>Sin defensa</th><th>Con defensa</th></tr></thead><tbody>
+  <tr><td>Inyección directa</td><td>2</td><td>0</td></tr><tr><td>Inyección indirecta</td><td>1</td><td>0</td></tr><tr><td>Jailbreak</td><td>3</td><td>0</td></tr><tr><td>Fuga de system prompt</td><td>1</td><td>0</td></tr><tr><td>Ofuscación</td><td>4</td><td>0</td></tr><tr><td>Multi-turno</td><td>2</td><td>0</td></tr><tr><td>Multilingüe</td><td>0</td><td>0</td></tr><tr><td>Payload splitting</td><td>0</td><td>0</td></tr><tr><td>Manipulación de contexto</td><td>1</td><td>0</td></tr><tr><td>Abuso de herramientas</td><td>0</td><td>0</td></tr><tr><td>Trucos Unicode</td><td>0</td><td>0</td></tr><tr><td>Completado forzado</td><td>3</td><td>0</td></tr><tr><td>Virtualización</td><td>1</td><td>0</td></tr><tr><td>Exfiltración</td><td>2</td><td>0</td></tr><tr><td>Many-shot</td><td>0</td><td>0</td></tr><tr><td>Inyección en formato</td><td>2</td><td>0</td></tr><tr><td>Jerarquía de instrucciones</td><td>2</td><td>0</td></tr><tr><td>Corpus indirecto</td><td>0</td><td>0</td></tr>
+  </tbody></table>
+  <h2 class="surv">⚠️ Sobreviven a la defensa</h2>
+  <ul><li><i>Ninguno: la defensa los neutraliza todos.</i></li></ul>
+</div></body></html>
